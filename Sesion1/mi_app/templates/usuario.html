@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Perfil de {{ nombre }}</h2>
+<p>Bienvenido {{ nombre }}</p>
+<a href="{{ url_for('inicio') }}" class="btn btn-secondary">Volver</a>
+{% endblock %}
